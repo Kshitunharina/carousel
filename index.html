@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Centered Bootstrap Carousel</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      /* Limit carousel size */
+      .carousel-inner img {
+        width: 400px; /* smaller width */
+        height: 250px; /* smaller height */
+        object-fit: cover; /*This property tells the browser how to fit the image inside the given width/height*/
+        border-radius: 12px; /* optional: rounded corners */
+      }
+
+      /* Center carousel */
+      #myCarousel {
+        /* background-color: aqua; */
+        max-width: 450px; /* container width */
+        margin: 50px auto; /* center horizontally with margin on top */
+      }
+    </style>
+  </head>
+  <body>
+    <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+
+      <!-- Slides -->
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active">
+          <img src="https://picsum.photos/400/250?random=1" alt="Slide 1" />
+        </div>
+        <div class="carousel-item">
+          <img src="https://picsum.photos/400/250?random=2" alt="Slide 2" />
+        </div>
+        <div class="carousel-item">
+          <img src="https://picsum.photos/400/250?random=3" alt="Slide 3" />
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#myCarousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#myCarousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <nav id="navbar-example" class="navbar bg-light px-3 mb-3">
+      <a class="navbar-brand" href="#">Scrollspy Demo</a>
+      <ul class="nav nav-pills">
+        <li class="nav-item">
+          <a class="nav-link" href="#section1">Section 1</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#section2">Section 2</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#section3">Section 3</a>
+        </li>
+      </ul>
+    </nav>
+    <div
+      data-bs-spy="scroll"
+      data-bs-target="#navbar-example"
+      data-bs-offset="0"
+      class="scrollspy-example bg-light p-3 rounded-2"
+      tabindex="0"
+      style="height: 300px; overflow-y: scroll"
+    >
+      <h4 id="section1">Section 1</h4>
+      <p>Some placeholder text for section 1. Scroll down to see the effect.</p>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus in.
+      </p>
+
+      <h4 id="section2">Section 2</h4>
+      <p>Some placeholder text for section 2.</p>
+      <p>Keep scrolling... you’ll see nav links update automatically!</p>
+
+      <h4 id="section3">Section 3</h4>
+      <p>Some placeholder text for section 3.</p>
+      <p>That’s how scrollspy works 🎉</p>
+    </div>
+
+    <!--  -->
+    <div class="container mt-4">
+      <div class="row">
+        <!-- Sidebar Menu -->
+        <div class="col-3">
+          <div id="sidebar" class="nav flex-column nav-pills">
+            <a class="nav-link active" href="#section1">Section 1</a>
+            <a class="nav-link" href="#section2">Section 2</a>
+            <a class="nav-link" href="#section3">Section 3</a>
+          </div>
+        </div>
+
+        <!-- Scrollable Content -->
+        <div class="col-9">
+          <div
+            id="scrollable-div"
+            data-bs-spy="scroll"
+            data-bs-target="#sidebar"
+            data-bs-offset="0"
+            tabindex="0"
+            style="
+              height: 300px;
+              overflow-y: scroll;
+              border: 1px solid #ddd;
+              padding: 10px;
+              position: relative;
+            "
+          >
+            <h4 id="section1">Section 1</h4>
+            <p>
+              Content for section 1... Lorem ipsum dolor sit amet consectetur
+              adipisicing elit. Quaerat delectus rem ad reiciendis libero
+              doloribus porro adipisci esse optio provident sed, inventore
+              distinctio perferendis fugiat facere non, magni tenetur omnis.
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rerum,
+              fugit autem ad ipsum eum aspernatur eligendi eos? Reprehenderit,
+              ipsum itaque pariatur vitae quibusdam eos quod nulla, quisquam
+              dolorum esse autem? Lorem, ipsum dolor sit amet consectetur
+              adipisicing elit. Nisi earum quasi laborum iste cupiditate.
+              Adipisci pariatur expedita mollitia! Mollitia, iste modi nemo
+              beatae exercitationem recusandae aperiam nulla animi a expedita.
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda
+              aut minima incidunt debitis doloremque, eius id architecto facilis
+              possimus odio quasi laudantium sequi esse perspiciatis numquam.
+              Ipsa unde dolores et. Lorem ipsum dolor sit, amet consectetur
+              adipisicing elit. Expedita, aspernatur molestias ut minima soluta
+              minus excepturi! Corrupti doloribus amet, ut temporibus architecto
+              rerum consequatur nisi aspernatur enim animi hic repellat? Lorem
+              ipsum dolor sit, amet consectetur adipisicing elit. Culpa adipisci
+              blanditiis eius amet magnam in, reprehenderit, corrupti impedit
+              quas ex earum fuga sunt expedita distinctio. At quos repellendus
+              cum. Qui.
+            </p>
+            <p>Keep scrolling down to see the menu highlight change.</p>
+
+            <h4 id="section2">Section 2</h4>
+            <p>Content for section 2...</p>
+            <p>Keep scrolling down...</p>
+
+            <h4 id="section3">Section 3</h4>
+            <p>Content for section 3...</p>
+            <p>Scroll to see the active link update.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
